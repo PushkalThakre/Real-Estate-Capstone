@@ -1,0 +1,19 @@
+
+====================================================
+  REAL ESTATE PRICE PREDICTION — EVALUATION REPORT
+====================================================
+  Model      : GradientBoosting
+  Dataset    : house_prices.csv (300 records)
+  Target     : Price (INR)
+----------------------------------------------------
+  PERFORMANCE METRICS
+  R² Score   : 0.9861
+  MAE        : ₹1,027,149
+  RMSE       : ₹1,406,911
+  MAPE       : 4.72%
+----------------------------------------------------
+  INTERPRETATION
+  • R² = 0.9861 → Model explains 98.6% of price variance
+  • Mean absolute error of ₹1.03M per prediction
+  • Predictions are within ±4.7% of actual price on average
+====================================================
